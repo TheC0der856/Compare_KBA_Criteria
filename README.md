@@ -2,7 +2,7 @@
 
 
 Compare all metrics to identify KBAs with criteria B1 for Ariagona margaritae: (i) mature individuals, (ii) area of occupancy, (iii) extend of suitable habitat, (iv) range, (v) number of localities, and (vi) distinct genetic diversity. Additionally a structure analysis and a PCA was conducted, potential KBAs were identified and the results of all metrics were compared. Detailed discriptions of all calculations can be found at: 
-Gronefeld, S. C., López, H., Hawlitschek, O., Schulte-Middelmann, T., Hofmann, F., Tandukar, P., & Hochkirch, A. (2026). Comparison of metrics for identifying Key Biodiversity Areas. Biological Conservation, 319, 111863. https://doi.org/10.1016/j.biocon.2026.111863
+https://doi.org/10.1016/j.biocon.2026.111863
 
 
 Assessing genetic data: 
